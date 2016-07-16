@@ -1,1 +1,1 @@
-Welcome to the 52ff-elcapitan-toolbox wiki!
+- [How to install](https://github.com/Ty3uK/52ff-elcapitan-toolbox/wiki/How-to-install)
